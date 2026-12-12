@@ -42,9 +42,3 @@ void writeFile()
 
     file.close(); // Close the file
 }
-
-int main()
-{
-    writeFile();
-    return 0;
-}

@@ -14,19 +14,3 @@ void secondCalculation(double totalIncome, double totalExpenses)
     //must display resulting calculation to console
     cout << "\nRemaining Balance: $" << remainingBalance << endl;
 }
-
-int main()
-{
-    double totalIncome;
-    double totalExpenses;
-
-    cout << "Enter total income: $";
-    cin >> totalIncome;
-
-    cout << "Enter total expenses: $";
-    cin >> totalExpenses;
-
-    secondCalculation(totalIncome, totalExpenses);
-
-    return 0;
-}

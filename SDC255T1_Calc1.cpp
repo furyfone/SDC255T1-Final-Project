@@ -14,19 +14,3 @@ void firstCalculation(double income1, double income2)
     //calculation must display to the console
     cout << "\nTotal Income: $" << totalIncome << endl;
 }
-
-int main()
-{
-    double income1;
-    double income2;
-
-    cout << "Enter first income amount: $";
-    cin >> income1;
-
-    cout << "Enter second income amount: $";
-    cin >> income2;
-
-    firstCalculation(income1, income2);
-
-    return 0;
-}
